@@ -5,6 +5,11 @@ hackerspaces:
     lat: 52.502840
     lon: 7.226222
     note: Searching for a new location (currently only on invite). Contact info[at]futev.de
+  - name: Klüterraum Papenburg e.V.
+    city: Papenburg
+    lat: 53.079892
+    lon: 7.392671
+    url: https://www.klueterraum.de/
   - name: Moormaker
     city: Sustrum-Moor
     url: https://moormaker.space
